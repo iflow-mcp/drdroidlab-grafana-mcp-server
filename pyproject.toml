@@ -7,7 +7,7 @@ path = "src/grafana_mcp_server/__init__.py"
 pattern = "__version__ = ['\"](?P<version>[^'\"]*)['\"]"
 
 [project]
-name = "grafana-mcp-server"
+name = "iflow-mcp_drdroidlab-grafana-mcp-server"
 version = "0.1.0"
 description = "MCP Server for Grafana API integration - enables AI assistants to query Grafana dashboards, datasources, and metrics"
 readme = "README.md"
@@ -249,3 +249,6 @@ line-ending = "auto"
 
 [tool.ruff.isort]
 known-first-party = ["grafana_mcp_server"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grafana_mcp_server"]
